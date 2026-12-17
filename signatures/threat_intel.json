@@ -1,11 +1,11 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "last_synced": "2026-12-16T13:47:47.817189+00:00",
+    "last_synced": "2026-12-17T08:59:31.168470+00:00",
     "generator": "LLMFirewall AI Threat Intelligence Pipeline",
     "maintainer": "Livesh L <liveshjaidj@gmail.com>",
     "license": "Apache-2.0",
-    "total_advisories": 519,
+    "total_advisories": 521,
     "target_packages": [
       "langchain",
       "langchain-core",
@@ -23,14 +23,14 @@
     ],
     "severity_breakdown": {
       "CRITICAL": 83,
-      "HIGH": 129,
-      "MODERATE": 286,
+      "HIGH": 130,
+      "MODERATE": 287,
       "LOW": 21
     },
     "owasp_distribution": {
+      "LLM04: Model Denial of Service": 113,
+      "LLM01: Prompt Injection": 173,
       "LLM02: Insecure Output Handling": 133,
-      "LLM01: Prompt Injection": 172,
-      "LLM04: Model Denial of Service": 112,
       "LLM06: Sensitive Information Disclosure": 11,
       "LLM05: Supply Chain Vulnerabilities": 77,
       "LLM07: Insecure Plugin Design": 3,
@@ -98,6 +98,28 @@
     }
   },
   "advisories": [
+    {
+      "id": "GHSA-v267-gpq6-pvhv",
+      "cve": "CVE-2026-59719",
+      "package": "vllm",
+      "ecosystem": "PyPI",
+      "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "severity": "HIGH",
+      "owasp_category": "LLM04: Model Denial of Service",
+      "published_at": "2026-12-16T18:30:48Z",
+      "reference_url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-v267-gpq6-pvhv"
+    },
+    {
+      "id": "GHSA-984c-w4rc-mv87",
+      "cve": "CVE-2026-59718",
+      "package": "vllm",
+      "ecosystem": "PyPI",
+      "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "severity": "MODERATE",
+      "owasp_category": "LLM01: Prompt Injection",
+      "published_at": "2026-12-16T18:29:17Z",
+      "reference_url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-984c-w4rc-mv87"
+    },
     {
       "id": "GHSA-vvpg-rrww-wpmh",
       "cve": "CVE-2026-115917",

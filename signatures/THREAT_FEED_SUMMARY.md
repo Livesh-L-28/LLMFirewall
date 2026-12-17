@@ -1,8 +1,8 @@
 # 🛡️ LLMFirewall Live AI Threat Intelligence Feed
 
 > **Automated Threat Pipeline Status:** 🟢 Active  
-> **Last Synchronized:** `2026-12-16T13:47:47.817189+00:00`  
-> **Total Monitored Advisories:** `519` (`83` Critical, `129` High, `286` Moderate)  
+> **Last Synchronized:** `2026-12-17T08:59:31.168470+00:00`  
+> **Total Monitored Advisories:** `521` (`83` Critical, `130` High, `287` Moderate)  
 > **Monitored Ecosystem:** PyPI AI/ML Stack (`langchain`, `transformers`, `openai`, `chromadb`, `vllm`, `fastapi`, `torch`, etc.)
 
 ---
@@ -11,9 +11,9 @@
 
 | OWASP Category | Active Advisories |
 | :--- | :---: |
-| **LLM01: Prompt Injection** | `172` |
+| **LLM01: Prompt Injection** | `173` |
 | **LLM02: Insecure Output Handling** | `133` |
-| **LLM04: Model Denial of Service** | `112` |
+| **LLM04: Model Denial of Service** | `113` |
 | **LLM05: Supply Chain Vulnerabilities** | `77` |
 | **LLM06: Sensitive Information Disclosure** | `11` |
 | **LLM08: Excessive Agency** | `8` |
@@ -26,6 +26,8 @@
 
 | ID / CVE | Package | Severity | OWASP Category | Summary |
 | :--- | :--- | :---: | :--- | :--- |
+| [GHSA-v267-gpq6-pvhv](https://github.com/vllm-project/vllm/security/advisories/GHSA-v267-gpq6-pvhv) (CVE-2026-59719) | `vllm` | `HIGH` | LLM04: Model Denial of Service | vllm: Oversized images can exhaust server memory and disrupt service... |
+| [GHSA-984c-w4rc-mv87](https://github.com/vllm-project/vllm/security/advisories/GHSA-984c-w4rc-mv87) (CVE-2026-59718) | `vllm` | `MODERATE` | LLM01: Prompt Injection | vllm explicit truncation-side handling can cause excessive tokenizer resource consumption... |
 | [GHSA-vvpg-rrww-wpmh](https://github.com/vllm-project/vllm/security/advisories/GHSA-vvpg-rrww-wpmh) (CVE-2026-115917) | `vllm` | `LOW` | LLM02: Insecure Output Handling | vLLM: Permissive default CORS origins allow cross-origin requests to the vLLM HTTP server... |
 | [GHSA-8397-8qf6-f2gm](https://github.com/vllm-project/vllm/security/advisories/GHSA-8397-8qf6-f2gm) (CVE-2026-115913) | `vllm` | `MODERATE` | LLM02: Insecure Output Handling | vLLM: Phi-4 multimodal audio encoder materializes and retains full attention matrices: a s... |
 | [GHSA-gq5q-89c7-vhvx](https://github.com/vllm-project/vllm/security/advisories/GHSA-gq5q-89c7-vhvx) (CVE-2026-115914) | `vllm` | `MODERATE` | LLM02: Insecure Output Handling | vLLM DeepSeek-OCR image processing vulnerable to denial of service... |
@@ -49,8 +51,6 @@
 | [GHSA-gx7p-2j49-hfq4](https://github.com/vllm-project/vllm/security/advisories/GHSA-gx7p-2j49-hfq4) (CVE-2026-114055) | `vllm` | `HIGH` | LLM01: Prompt Injection | vLLM : DoS via unvalidated mm_processor_kwargs in multimodal image processors (Isaac, Inte... |
 | [GHSA-p92p-rxj5-7p2x](https://github.com/vllm-project/vllm/security/advisories/GHSA-p92p-rxj5-7p2x) (CVE-2026-114050) | `vllm` | `MODERATE` | LLM01: Prompt Injection | vLLM: Forged multimodal UUID + P0/P1 processor-cache eviction drift: unauthenticated remot... |
 | [PYSEC-2026-4362](https://github.com/vllm-project/vllm/security/advisories/GHSA-rh6f-3x46-j33q) (CVE-2026-114054) | `vllm` | `MEDIUM` | LLM05: Supply Chain Vulnerabilities | No summary provided... |
-| [PYSEC-2026-4361](https://github.com/vllm-project/vllm/security/advisories/GHSA-823j-m4cj-hmjf) (CVE-2026-114052) | `vllm` | `MEDIUM` | LLM01: Prompt Injection | No summary provided... |
-| [PYSEC-2026-4308](https://github.com/vllm-project/vllm/security/advisories/GHSA-935w-9g4m-p28p) (CVE-2026-105752) | `vllm` | `HIGH` | LLM01: Prompt Injection | vLLM: Harmony tool continuations drop `cache_salt` — restoring a cross-tenant prefix-cache... |
 
 ---
 
