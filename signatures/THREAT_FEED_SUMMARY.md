@@ -1,7 +1,7 @@
 # 🛡️ LLMFirewall Live AI Threat Intelligence Feed
 
 > **Automated Threat Pipeline Status:** 🟢 Active  
-> **Last Synchronized:** `2026-12-25T09:38:07.061628+00:00`  
+> **Last Synchronized:** `2026-12-26T09:11:32.612855+00:00`  
 > **Total Monitored Advisories:** `523` (`83` Critical, `132` High, `287` Moderate)  
 > **Monitored Ecosystem:** PyPI AI/ML Stack (`langchain`, `transformers`, `openai`, `chromadb`, `vllm`, `fastapi`, `torch`, etc.)
 
